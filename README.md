@@ -163,9 +163,6 @@ You can also view the Swagger UI at `http://localhost:3000/api-docs` after runni
 
 ### 3. Get Dashboard Metrics (Admin/Analyst)
 **Request:** `GET /api/dashboard` (Requires `Authorization: Bearer <token>`)
-```json
-// Empty GET Request
-```
 
 **Response:** `200 OK`
 ```json
